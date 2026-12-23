@@ -11,6 +11,7 @@ Releases were published on those dates. Pending contributions stay in
 
 ### Changed
 
+- Update the production dependency `symfony/yaml` from 8.1.12 to 8.2.1. ([#27](https://github.com/php-fast-forward/.github/pull/27), @dependabot[bot])
 - Update the development dependency `phpunit/phpunit` from 13.5.1 to 13.5.2. ([#28](https://github.com/php-fast-forward/.github/pull/28), @dependabot[bot])
 
 ## [0.3.2] - 2026-12-12
