@@ -7,6 +7,16 @@ milestones. Dates identify the source commits, not an assertion that GitHub
 Releases were published on those dates. Pending contributions stay in
 `.changelog/`; the existing automated version workflow owns their next release.
 
+## [0.3.2] - 2026-12-12
+
+### Changed
+
+- chore(deps): bump symfony/yaml from 8.1.11 to 8.1.12 in the composer-production group
+
+  Update dependencies: `symfony/yaml`.
+
+  ([#23](https://github.com/php-fast-forward/.github/pull/23), @dependabot[bot])
+
 ## [0.3.1] - 2026-11-25
 
 ### Changed
@@ -73,6 +83,7 @@ Releases were published on those dates. Pending contributions stay in
 - Correct SVG artwork transparency, badge links and underline spacing.
 - Refine image alignment, cropping and responsive sizing in the profile.
 
+[0.3.2]: https://github.com/php-fast-forward/.github/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/php-fast-forward/.github/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/php-fast-forward/.github/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/php-fast-forward/.github/compare/ea130ec1af8c01e4b13d7767f7dc51ec216e3087...e1c4dd7d9c25c61f36c8a93bea85ab241853b086
