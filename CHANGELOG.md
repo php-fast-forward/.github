@@ -25,6 +25,12 @@ Releases were published on those dates. Pending contributions stay in
 
   ([#32](https://github.com/php-fast-forward/.github/pull/32), @dependabot[bot])
 
+- chore(deps-dev): bump phpunit/phpunit from 13.5.2 to 13.5.4 in the composer-development group
+
+  Update dependencies: `phpunit/phpunit`.
+
+  ([#33](https://github.com/php-fast-forward/.github/pull/33), @dependabot[bot])
+
 ## [0.3.2] - 2026-12-12
 
 ### Changed
