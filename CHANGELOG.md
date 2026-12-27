@@ -7,12 +7,17 @@ milestones. Dates identify the source commits, not an assertion that GitHub
 Releases were published on those dates. Pending contributions stay in
 `.changelog/`; the existing automated version workflow owns their next release.
 
-## [0.3.3] - 2026-12-23
+## [0.3.3] - 2026-12-27
 
 ### Changed
 
 - Update the production dependency `symfony/yaml` from 8.1.12 to 8.2.1. ([#27](https://github.com/php-fast-forward/.github/pull/27), @dependabot[bot])
 - Update the development dependency `phpunit/phpunit` from 13.5.1 to 13.5.2. ([#28](https://github.com/php-fast-forward/.github/pull/28), @dependabot[bot])
+- chore(deps): bump symfony/yaml from 8.2.1 to 8.2.2 in the composer-production group
+
+  Update dependencies: `symfony/yaml`.
+
+  ([#31](https://github.com/php-fast-forward/.github/pull/31), @dependabot[bot])
 
 ## [0.3.2] - 2026-12-12
 
