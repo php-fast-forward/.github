@@ -19,6 +19,12 @@ Releases were published on those dates. Pending contributions stay in
 
   ([#31](https://github.com/php-fast-forward/.github/pull/31), @dependabot[bot])
 
+- chore(deps): bump the github-actions group with 2 updates
+
+  Update dependencies: `actions/upload-pages-artifact`, `shivammathur/setup-php`.
+
+  ([#32](https://github.com/php-fast-forward/.github/pull/32), @dependabot[bot])
+
 ## [0.3.2] - 2026-12-12
 
 ### Changed
