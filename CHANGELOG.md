@@ -7,6 +7,12 @@ milestones. Dates identify the source commits, not an assertion that GitHub
 Releases were published on those dates. Pending contributions stay in
 `.changelog/`; the existing automated version workflow owns their next release.
 
+## [0.3.4] - 2026-12-28
+
+### Changed
+
+- Update the contributor Changelog skill to the 0.7 release line. ([#34](https://github.com/php-fast-forward/.github/pull/34))
+
 ## [0.3.3] - 2026-12-27
 
 ### Changed
@@ -107,6 +113,7 @@ Releases were published on those dates. Pending contributions stay in
 - Correct SVG artwork transparency, badge links and underline spacing.
 - Refine image alignment, cropping and responsive sizing in the profile.
 
+[0.3.4]: https://github.com/php-fast-forward/.github/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/php-fast-forward/.github/compare/v0.3.1...v0.3.3
 [0.3.2]: https://github.com/php-fast-forward/.github/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/php-fast-forward/.github/compare/v0.3.0...v0.3.1
