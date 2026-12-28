@@ -7,6 +7,12 @@ milestones. Dates identify the source commits, not an assertion that GitHub
 Releases were published on those dates. Pending contributions stay in
 `.changelog/`; the existing automated version workflow owns their next release.
 
+## [0.4.0] - 2026-12-28
+
+### Added
+
+- Configure Renovate to propose stable GitHub skill source updates from `skills.json` using caret constraints without a `v` prefix, preserving local sources and Dependabot ownership of other dependencies. ([#36](https://github.com/php-fast-forward/.github/pull/36))
+
 ## [0.3.4] - 2026-12-28
 
 ### Changed
@@ -113,6 +119,7 @@ Releases were published on those dates. Pending contributions stay in
 - Correct SVG artwork transparency, badge links and underline spacing.
 - Refine image alignment, cropping and responsive sizing in the profile.
 
+[0.4.0]: https://github.com/php-fast-forward/.github/compare/v0.3.4...v0.4.0
 [0.3.4]: https://github.com/php-fast-forward/.github/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/php-fast-forward/.github/compare/v0.3.1...v0.3.3
 [0.3.2]: https://github.com/php-fast-forward/.github/compare/v0.3.1...v0.3.2
