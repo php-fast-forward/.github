@@ -21,11 +21,11 @@ Use public, sanitized material in examples, screenshots, and logs. Exclude secre
 ## Changelog in this repository
 
 For this organization profile and design repository, add one unique
-`.changelog/*.md` fragment per observable change. With PHP 8.5+ and CPX:
+`.changelog/*.md` fragment per observable change. Run the Changelog CLI with PHP 8.3 or later and CPX.
 
 ```sh
 cpx --skip-local fast-forward/changelog help add
-cpx --skip-local fast-forward/changelog add "Describe the change." --category=fixed --no-interaction
+cpx --skip-local fast-forward/changelog add "Describe the change." --category=fixed --type=patch --no-interaction
 cpx --skip-local fast-forward/changelog check --no-interaction
 ```
 
